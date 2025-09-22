@@ -1,0 +1,4 @@
+CalculationID,CalculationName,Expression,Role,Type,DAX_expression
+Calculation_270497499969150978,CntOfSalesPersons,"COUNTD([SalesPerson] )",measure,quantitative,"CALCULATE(DISTINCTCOUNT('Customer'[SalesPerson]))"
+Calculation_270497499968270337,NoOfCompanies,"COUNTD([CompanyName] )",measure,quantitative,"CALCULATE(DISTINCTCOUNT('Customer'[CompanyName]))"
+Calculation_270497499967447040,CntOfCustomers,"COUNT([CustomerID] )",measure,quantitative,"CALCULATE(COUNT('Customer'[CustomerID]))"

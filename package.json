@@ -9,7 +9,10 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@azure/identity": "^4.12.0",
+    "@azure/keyvault-secrets": "^4.10.0",
     "@azure/msal-browser": "^4.22.0",
+    "@azure/storage-blob": "^12.28.0",
     "framer-motion": "^12.23.12",
     "next": "15.5.2",
     "react": "19.1.0",
