@@ -14,14 +14,14 @@ export default function AppHeader({
         {/* Logo and Name Leftmost */}
         <div className="flex items-center gap-3 mr-auto">
           <Image
-            src="/WinRMALogo.png"
-            alt="WinRMA Logo"
+            src="/WinBIMSLogo.png"
+            alt="WinBIMS Logo"
             width={80}
             height={80}
             className="object-contain rounded-lg"
           />
           <span className="text-2xl font-extrabold text-white tracking-tight font-[Calibri]">
-            WinRMA
+            WinBIMS
           </span>
         </div>
 

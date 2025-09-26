@@ -10,7 +10,8 @@ export default function ProjectOverview({ onNext }: { onNext: (company: string, 
             <svg width="48" height="48" fill="none" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#fff" /><path d="M16 32V16h16v16H16zm2-2h12V18H18v12zm2-8h8v2h-8v-2zm0 4h8v2h-8v-2z" fill="#2563eb" /></svg>
           </span>
           <h1 className="text-5xl font-extrabold text-center text-gray-800 mb-1 tracking-tight drop-shadow-lg"><span className="bg-gradient-to-r from-blue-400 via-orange-400 to-gray-500 bg-clip-text text-transparent font-bold">
-            Report Migration Accelerator
+            {/* Report Migration Accelerator */}
+            Business Intelligence Modernization Suite
           </span></h1>
           <p className="text-lg text-gray-500 text-center max-w-2xl">
             AI-powered migration from Legacy reporting platform to Fabric Power BI, fast, intelligent, and worry-free.

@@ -52,7 +52,7 @@ export default function Login({ onLogin }: { onLogin: (user: { name: string; ema
           <span className="inline-block bg-gradient-to-r from-blue-600 to-orange-400 rounded-full p-3 mb-6 shadow-lg">
             <svg width="48" height="48" fill="none" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#fff"/><path d="M16 32V16h16v16H16zm2-2h12V18H18v12zm2-8h8v2h-8v-2zm0 4h8v2h-8v-2z" fill="#2563eb"/></svg>
           </span>
-          <h1 className="text-4xl font-extrabold mb-4 text-center text-gray-800 tracking-tight drop-shadow-lg">Sign in to WinRMA</h1>
+          <h1 className="text-4xl font-extrabold mb-4 text-center text-gray-800 tracking-tight drop-shadow-lg">Sign in to WinBIMS</h1>
           <p className="text-lg text-gray-500 text-center mb-8 max-w-md">Access your migration dashboard and tools by signing in with your Microsoft account.</p>
           <button
             onClick={handleLogin}
